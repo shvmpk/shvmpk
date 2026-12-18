@@ -26,6 +26,7 @@ My interests include distributed systems, API design, asynchronous processing, d
 | Repository | Description |
 | :--- | :--- |
 | **[shvmpk/stock-ledger](https://github.com/shvmpk/stock-ledger)** | A focused inventory & order ledger for small e-commerce sellers — atomic stock reservations that make overselling impossible, supplier receiving, packing & carrier dispatch. Spring Boot 4 · Java 21 · PostgreSQL · React 19 · Testcontainers. |
+| **[shvmpk/retry-box](https://github.com/shvmpk/retry-box)** | Reliable at-least-once background job engine built with Java 21, Spring Boot, PostgreSQL, and RabbitMQ, with retries, leases, and a React operations dashboard. |
 | **[shvmpk/url-shortener](https://github.com/shvmpk/url-shortener)** | An advanced, production-grade URL shortening service built for internet-scale systems. Designed with scalability, observability, and extensibility in mind — yet still under active development with new features being added regularly. |
 | **[shvmpk/linkedin-ai-composer](https://github.com/shvmpk/linkedin-ai-composer)** | A privacy-first Chrome extension that generates LinkedIn posts in your own voice using your own AI provider — cloud or local. No backend, no subscription, no data leaves your browser |
 | **[shvmpk/spring-ai-local-rag](https://github.com/shvmpk/spring-ai-local-rag)** | Document Search & Insights Platform (Local AI Chat + Document ETL + Model Management Platform) |
