@@ -3,6 +3,7 @@
 # Lines starting with # are ignored. Order here = order shown in README.
 
 shvmpk/stock-ledger
+shvmpk/retry-box
 shvmpk/url-shortener
 shvmpk/linkedin-ai-composer
 shvmpk/spring-ai-local-rag
