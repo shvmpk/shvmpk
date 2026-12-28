@@ -1,22 +1,33 @@
-# Hi, I'm Shivam 👋
+<h3 align="left">👋 About Me</h3>
 
-### Software Engineer | Distributed Systems
+I'm a Software Engineer with 3+ years of experience building backend services and full-stack applications. I primarily work with Java, Spring Boot, React, and TypeScript, and enjoy exploring different approaches to solving engineering problems.
+ 
+I'm also interested in Generative AI, particularly LLMs and Retrieval-Augmented Generation (RAG), and experimenting with ways to turn these technologies into useful, practical applications.
+ 
+I enjoy understanding how things work under the hood, exploring new technologies, and building solutions that solve real-world problems. I'm always interested in learning from other developers, exchanging ideas, and collaborating on interesting projects.
+ 
+**What I Enjoy Working On**
+- **Backend Development**: APIs, microservices, system design, and distributed systems.
+- **Full-Stack Development**: Building applications from database to user interface.
+- **Generative AI**: Exploring LLMs, RAG, and practical AI-powered applications.
+- **Engineering Practices**: Clean code, security, testing, and maintainable architecture.
 
-I enjoy building backend systems and exploring the engineering challenges behind reliable, scalable applications.
-
-My interests include distributed systems, API design, asynchronous processing, database optimization, cloud infrastructure, and self-hosted AI applications.
+<h3 align="left">🛠️ Tech Stack</h3>
 
 
-## 🛠️ Tech Stack
+- Languages: <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+- Backend & Security: <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" /> <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" /> <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logoColor=white" /> <img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square" /> <img src="https://img.shields.io/badge/Microservices-2496ED?style=flat-square" /> <img src="https://img.shields.io/badge/OAuth_2.0-3C3C3D?style=flat-square&logo=auth0&logoColor=white" /> <img src="https://img.shields.io/badge/OIDC-EB5424?style=flat-square&logo=openid&logoColor=white" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+- Frontend: <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+- Databases & Messaging: <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" /> <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+- Testing: <img src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white" /> <img src="https://img.shields.io/badge/Mockito-78A641?style=flat-square" />
+- Build & Version Control: <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" /> <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+- Cloud & DevOps: <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" /> <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square" />
+- Generative AI: <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square" /> <img src="https://img.shields.io/badge/RAG-4285F4?style=flat-square" /> <img src="https://img.shields.io/badge/vLLM-5C3EE8?style=flat-square" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" /> <img src="https://img.shields.io/badge/AI_Assisted_Development-8A2BE2?style=flat-square" />
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,kafka,rabbitmq,docker,kubernetes,aws,githubactions,linux,git,ts,js,react,nextjs,nodejs,python&perline=9" />
-</div>
-
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/shvmpk/) · [GitHub](https://github.com/shvmpk)
+I especially enjoy the space where engineering meets users, from understanding their needs to showing them a working solution.
+ 
+Feel free to connect or reach out!
+[LinkedIn](https://www.linkedin.com/in/shvmpk/)
 
 
 <h3 align="left">📌 Pinned Repos</h3>
