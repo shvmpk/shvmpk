@@ -62,6 +62,13 @@ Feel free to connect or reach out!
 <table>
   <tr>
     <td align="center">
+      <a href="https://github.com/standardgalactic">
+        <img src="https://avatars2.githubusercontent.com/u/43516554" width="100px;" alt="standardgalactic"/>
+      </a>
+      <br />
+      <a href="https://github.com/standardgalactic">Cogito Ergo Sum</a>
+    </td>
+    <td align="center">
       <a href="https://github.com/esin">
         <img src="https://avatars2.githubusercontent.com/u/69767" width="100px;" alt="esin"/>
       </a>
@@ -103,6 +110,8 @@ Feel free to connect or reach out!
       <br />
       <a href="https://github.com/AbdoXCode">Abdelrhman Ayman</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/David-Horjet">
         <img src="https://avatars2.githubusercontent.com/u/93748510" width="100px;" alt="David-Horjet"/>
@@ -110,8 +119,6 @@ Feel free to connect or reach out!
       <br />
       <a href="https://github.com/David-Horjet">David Horjet</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/johnny-rice">
         <img src="https://avatars2.githubusercontent.com/u/718718" width="100px;" alt="johnny-rice"/>
@@ -154,6 +161,8 @@ Feel free to connect or reach out!
       <br />
       <a href="https://github.com/Brigoliboon">Brigoliboon</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/rj-rishav">
         <img src="https://avatars2.githubusercontent.com/u/58115693" width="100px;" alt="rj-rishav"/>
@@ -161,8 +170,6 @@ Feel free to connect or reach out!
       <br />
       <a href="https://github.com/rj-rishav">rj-rishav</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/OmTiwary">
         <img src="https://avatars2.githubusercontent.com/u/143310925" width="100px;" alt="OmTiwary"/>
@@ -205,6 +212,8 @@ Feel free to connect or reach out!
       <br />
       <a href="https://github.com/sagarscaminosoftai">sagar sharma</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/gsiddhi04">
         <img src="https://avatars2.githubusercontent.com/u/155354417" width="100px;" alt="gsiddhi04"/>
@@ -212,8 +221,6 @@ Feel free to connect or reach out!
       <br />
       <a href="https://github.com/gsiddhi04">gsiddhi04</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/Sypher0Dronzer">
         <img src="https://avatars2.githubusercontent.com/u/83546205" width="100px;" alt="Sypher0Dronzer"/>
