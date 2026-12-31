@@ -27,8 +27,11 @@ I enjoy understanding how things work under the hood, exploring new technologies
 I especially enjoy the space where engineering meets users, from understanding their needs to showing them a working solution.
  
 Feel free to connect or reach out!
-[LinkedIn](https://www.linkedin.com/in/shvmpk/)
 
+## 📫 Get in touch
+
+- 👔 [LinkedIn](https://www.linkedin.com/in/shvmpk/)
+- 📧 [Email](mailto:shvmpk@proton.me)
 
 <h3 align="left">📌 Pinned Repos</h3>
 
