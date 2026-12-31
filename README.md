@@ -29,6 +29,7 @@ I especially enjoy the space where engineering meets users, from understanding t
 Feel free to connect or reach out!
 
 <h3 align="left">📫 Get in touch</h3>
+
 - 👔 [LinkedIn](https://www.linkedin.com/in/shvmpk/)
 - 📧 [Email](mailto:shvmpk@proton.me)
 
